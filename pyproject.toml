@@ -44,4 +44,4 @@ Download = "https://github.com/datosgobar/georef-ar-address/archive/0.0.10.tar.g
 include-package-data = true
 
 [tool.setuptools.package-data]
-georef_ar_address = ["grammars/*.cfg"]
+georef_ar_address = ["grammars/*.cfg", "grammars/*.yml"]
